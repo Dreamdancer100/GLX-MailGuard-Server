@@ -104,6 +104,24 @@ Du kannst GLX MailGuard Server 14 Tage kostenlos testen. Danach schaltest du ihn
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 Die GLX Programmfamilie
+
+GLX MailGuard Server gehört zu diesen GLX Programmgruppen:
+
+**GLX Mail & Spamschutz** · [Gruppe anzeigen](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-mail&type=repositories)
+- [GLX Mail Server](https://github.com/Dreamdancer100/GLX-Mail-Server) – Mailserver für deine externen E-Mail-Konten
+- [GLX Mail Windows](https://github.com/Dreamdancer100/GLX-Mail-Windows) – E-Mail-Programm für Windows mit Kalender und Adressbuch
+- [GLX Mail Postfach](https://github.com/Dreamdancer100/GLX-Mail-Postfach-Mailbox-) – dein eigenes GLX Postfach mit Kalender, Adressbuch und Sicherung
+- [GLX Mail Guard](https://github.com/Dreamdancer100/GLX-Mail-Guard) – Nextcloud-App: eine Sperrliste für alle Mailkonten
+- [GLX Spam Guard](https://github.com/Dreamdancer100/GLX-Spam-Guard) – Spamfilter für Windows mit Sperr- und Erlaubt-Listen
+- [GLX Mail Reload](https://github.com/Dreamdancer100/Nextcloud-GLX-Mail-Reload) – Nextcloud-App, die Nextcloud Mail aktuell hält
+
+🔎 [Alle GLX Programme auf GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 Lizenz
 
 GLX MailGuard Server ist kommerzielle Software von **Dreamworld GLX Tools**, [glx-tools.de](https://glx-tools.de). Der Quellcode wird nicht veröffentlicht.
